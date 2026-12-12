@@ -1,0 +1,11 @@
+[Default Applications]
+x-scheme-handler/clash=flclash-url-handler.desktop
+x-scheme-handler/clashmeta=flclash-url-handler.desktop
+x-scheme-handler/flclash=flclash-url-handler.desktop
+text/julia=com.microsoft.VSCode.desktop
+inode/directory=org.gnome.Nautilus.desktop
+application/toml=com.microsoft.VSCode.desktop
+
+[Added Associations]
+text/julia=com.microsoft.VSCode.desktop;
+application/toml=com.microsoft.VSCode.desktop;
