@@ -175,7 +175,7 @@ follows_mouse = "off"
 
 # ────────────── 窗口规则：打开即最大化（niri 的 open-maximized）──────────────
 [[window_rule]]
-match.app_id = "^(firefox)$"
+match.app_id = "^(firefox|kitty)$"
 default_maximize = true
 
 # ────────────── 窗口规则：打开即全屏（niri 的 open-fullscreen）──────────────
